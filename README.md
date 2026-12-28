@@ -24,10 +24,13 @@
 SmartScreen 警告が表示されます。公式サイトに掲載した SHA-256 と
 照合することで、ファイルが改ざんされていないことを確認できます。
 
+配布ファイル名は GitHub 側の変換により、製品名の「=」が「.」に
+置き換わった形でダウンロードされます。
+
 PowerShell で次を実行し、公式サイトの掲載値と一致するか確認してください。
 
-    Get-FileHash .\R+AI=S-Trial-1.0.0-Setup.exe -Algorithm SHA256
-    Get-FileHash .\N+AI=S-1.0.0-Setup.exe -Algorithm SHA256
+    Get-FileHash .\R+AI.S-Trial-1.0.0-Setup.exe -Algorithm SHA256
+    Get-FileHash .\N+AI.S-1.0.0-Setup.exe -Algorithm SHA256
 
 各 Release にも `SHA256SUMS.txt` を添付していますが、照合の正は
 公式サイトの掲載値です。
