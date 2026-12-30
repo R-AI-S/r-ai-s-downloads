@@ -13,8 +13,11 @@
 - 公式サイト: https://r-ai-s.app/
 - ダウンロードページ: https://r-ai-s.app/download/
 
-両製品とも、キーなしで14日間、すべての機能を試せるトライアル版です
+両製品とも1.0.1で、キーなしで14日間、すべての機能を試せます
 （R+AI=Sは出力に薄い透かしが入ります）。
+有料ライセンスの販売開始後は、再インストールなしでそのまま
+キー登録で製品版になります（販売は準備中です）。
+1.0.0をお使いの方は、1.0.1へ更新してからキーを登録してください。
 ダウンロードにあたり、氏名やメールアドレスの入力は不要です。
 動作には Windows 10/11 64-bit と、別途 R for Windows が必要です。
 
@@ -29,8 +32,8 @@ SmartScreen 警告が表示されます。公式サイトに掲載した SHA-256
 
 PowerShell で次を実行し、公式サイトの掲載値と一致するか確認してください。
 
-    Get-FileHash .\R+AI.S-Trial-1.0.0-Setup.exe -Algorithm SHA256
-    Get-FileHash .\N+AI.S-1.0.0-Setup.exe -Algorithm SHA256
+    Get-FileHash .\R+AI.S-1.0.1-Setup.exe -Algorithm SHA256
+    Get-FileHash .\N+AI.S-1.0.1-Setup.exe -Algorithm SHA256
 
 各 Release にも `SHA256SUMS.txt` を添付していますが、照合の正は
 公式サイトの掲載値です。
